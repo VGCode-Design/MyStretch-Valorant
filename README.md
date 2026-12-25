@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="assets/banner-jett.jpeg" alt="MyStretch - Valorant Banner by VG.DEV" width="100%" />
+</p>
+
+
 # MyStretch - Valorant
 
 Launcher local para aplicar **True Stretch** no VALORANT em monitores únicos ou duplos, com abertura animada, visual em vidro líquido escuro (`Acrylic` / `Mica` / `Sólido`) e restauração automática de resolução, ordem dos monitores e drivers ao fechar o jogo.
