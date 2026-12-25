@@ -1,6 +1,14 @@
+
 <p align="center">
-  <img src="assets/banner-jett.jpeg" alt="MyStretch - Valorant Banner by VG.DEV" width="100%" />
+  <img
+    src="assets/banner-jett.jpeg"
+    alt="MyStretch - Valorant by VG.DEV"
+    width="100%"
+  />
 </p>
+
+# MyStretch - Valorant
+
 
 
 # MyStretch - Valorant
