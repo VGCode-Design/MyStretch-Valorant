@@ -27,6 +27,8 @@ Launcher local para aplicar **True Stretch** no VALORANT em monitores únicos ou
 | **NVIDIA** | Automática via NVAPI | Automática via NVAPI + Windows CCD |
 | **Intel** | Automática via IGCL (`ControlLib.dll`) | Automática via IGCL + Windows CCD |
 | **AMD** | Manual (Adrenalin ou CRU) | Via Windows CCD (pode exigir *Escala de GPU → Painel completo* no Adrenalin) |
+| **AMD — Resolução customizada (Criar +): Via ADL (atiadlxx.dll), com fallback manual (Adrenalin/CRU)|
+| **AMD — Escala "Tela inteira": Automática via ADL (Painel completo) + Windows CCD |
 
 ### Usando em placa AMD (v1.0)
 A criação automática de resoluções customizadas em AMD ainda não está integrada. Antes de jogar:
